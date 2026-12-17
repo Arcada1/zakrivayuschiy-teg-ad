@@ -1,1 +1,40 @@
-/* В этом файле будут храниться все значения переменных в исходном состоянии, а так же их изменения в зависимости от ширины устройства */
+/* CSS-переменные проекта */
+
+:root {
+  --font-main: 'Inter', sans-serif;
+  --font-accent: 'PressStart2P', monospace;
+  --font-weight-text: 400;
+  --font-weight-title: 785;
+
+  --page-background:
+    repeating-linear-gradient(
+      to right,
+      #d3d3d3 0 2px,
+      transparent 2px 4px
+    ),
+    repeating-linear-gradient(
+      to bottom,
+      #d3d3d3 0 2px,
+      transparent 2px 4px
+    ),
+    linear-gradient(
+      to bottom,
+      #e7e7e7 0.01%,
+      #1a1a1a 100%
+    );
+
+  --bg-color: #ffffff;
+  --text-color: #000000;
+  --contour-color: #000000;
+  --animation-fill-color: #ff0000;
+  --focus-color: #ff0000;
+
+  --label-color: #ffffff;
+  --label-stroke-color: #000000;
+
+  --button-bg-color: #ffffff;
+  --button-hover-bg-color: #000000;
+  --button-text-color: #ffffff;
+
+  --content-width: clamp(320px, 100%, 700px);
+}
